@@ -1,0 +1,4 @@
+id,name,plate,capacity_kg,cost_per_km,driver,shift_start,shift_end
+V1,Volvo FH 460,WR 12345,3500,2.80,Andriy Bondarenko,06:00,18:00
+V2,DAF XF 480,WR 67890,3500,2.75,Sergiy Kovalenko,07:00,19:00
+V3,MAN TGX 18.470,WR 11223,2800,2.60,Mykola Petrenko,06:30,18:30
